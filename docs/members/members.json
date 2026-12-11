@@ -31,7 +31,7 @@
   },
   {
     "name": "Ciddhartha Kumam",
-    "github": "template-frontend",
+    "github": "Pitubon",
     "role": "Starter Template — Frontend",
     "track": "Frontend & Web",
     "year": "Open Slot",
@@ -41,11 +41,11 @@
       "CSS",
       "UI"
     ],
-    "folder": "members/_template/index.html",
+    "folder": "members/pitubon/index.html",
     "isTemplate": true
   },
   {
-    "name": "Ciddhartha Kumam",
+    "name": "",
     "github": "template-backend",
     "role": "Starter Template — Backend",
     "track": "Backend & Systems",
@@ -60,7 +60,7 @@
     "isTemplate": true
   },
   {
-    "name": "Ciddhartha Kumam",
+    "name": "",
     "github": "template-docs-design",
     "role": "Starter Template — Docs & UI/UX",
     "track": "Docs & Design",
